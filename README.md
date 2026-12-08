@@ -1,0 +1,1 @@
+V domě se stala vražda. Tvým úkolem je projít místnosti a pozbírat veškeré vodítka k odhalení vraha.
